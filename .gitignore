@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# HF / caches
+.cache/
+.cache_huggingface/
+.huggingface/

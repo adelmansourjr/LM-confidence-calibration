@@ -1,0 +1,23 @@
+{
+  "preds_file": "results/preds.jsonl",
+  "n_total": 200,
+  "n_answered": 200,
+  "coverage": 1.0,
+  "accuracy_all": 0.8450000286102295,
+  "accuracy_answered": 0.845,
+  "ece": 0.0566074526309967,
+  "brier": 0.07917430251836777,
+  "bins": 10,
+  "binning": "width",
+  "include_unanswered": false,
+  "outputs": {
+    "risk_coverage_png": "results/risk_coverage.png",
+    "reliability_png": "results/reliability.png",
+    "confidence_hist_png": "results/confidence_hist.png"
+  },
+  "notes": {
+    "confidence_source": "max(choice_probs) if present, else row['confidence']",
+    "ece_definition": "sum_k (n_k/N) * |acc_k - conf_k| over bins",
+    "calibration_subset": "answered-only unless --include_unanswered is set"
+  }
+}
